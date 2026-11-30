@@ -1,2 +1,2 @@
-# sites
+# Sites
 Sample projects
