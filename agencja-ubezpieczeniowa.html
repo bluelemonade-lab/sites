@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ostoja – Agencja Ubezpieczeniowa | OC, AC, dom, życie, firma | Strona pokazowa</title>
+  <meta name="description"
+    content="Ostoja Agencja Ubezpieczeniowa – niezależne porównanie ofert 20 towarzystw. Ubezpieczenia komunikacyjne, mieszkaniowe, na życie i dla firm. Strona demonstracyjna – dane fikcyjne.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="canonical" href="https://www.example.com/ostoja/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ostoja – niezależna agencja ubezpieczeniowa">
+  <meta property="og:description" content="Porównujemy oferty 20 towarzystw i dobieramy ochronę do Twojego życia.">
+  <meta property="og:locale" content="pl_PL">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l12 5v8c0 8-5 13-12 15C9 28 4 23 4 15V7z' fill='%230F766E'/%3E%3Cpath d='M10 16l4 4 8-9' stroke='%23fff' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"InsuranceAgency","name":"Ostoja Agencja Ubezpieczeniowa (strona pokazowa)","description":"Niezależna agencja ubezpieczeniowa – OC/AC, dom, życie, firma.","url":"https://www.example.com/ostoja/","telephone":"+48 000 000 000","priceRange":"$$"}
+</script>
+  <style>
+    :root {
+      --ink: #0C2B3A;
+      --teal: #0F766E;
+      --teal-d: #0A5A54;
+      --mint: #E3F2EF;
+      --sky: #E8F1F7;
+      --bg: #F6FAFA;
+      --gold: #F2B84B;
+      --mut: #52687A;
+      --line: #D6E3E6;
+      --r: 22px
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-weight: 600;
+      line-height: 1.12
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    svg {
+      max-width: 100%
+    }
+
+    .wrap {
+      width: min(1120px, 92%);
+      margin-inline: auto
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: .95rem 1.7rem;
+      border-radius: 999px;
+      font: 600 1rem 'Plus Jakarta Sans';
+      border: 0;
+      cursor: pointer;
+      transition: .25s
+    }
+
+    .btn-p {
+      background: var(--teal);
+      color: #fff
+    }
+
+    .btn-p:hover {
+      background: var(--teal-d);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -12px rgba(15, 118, 110, .7)
+    }
+
+    .btn-g {
+      background: #fff;
+      color: var(--ink);
+      border: 1.5px solid var(--line)
+    }
+
+    .btn-g:hover {
+      border-color: var(--teal)
+    }
+
+    header {
+      position: fixed;
+      inset: 14px 0 auto;
+      z-index: 50
+    }
+
+    .nav {
+      width: min(1120px, 92%);
+      margin-inline: auto;
+      background: rgba(255, 255, 255, .88);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: .55rem .6rem .55rem 1.4rem;
+      box-shadow: 0 10px 30px -18px rgba(12, 43, 58, .4)
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: .55rem;
+      font: 600 1.5rem 'Newsreader'
+    }
+
+    .menu {
+      display: flex;
+      align-items: center;
+      gap: 1.7rem;
+      font-weight: 500;
+      font-size: .96rem
+    }
+
+    .menu a:not(.btn):hover {
+      color: var(--teal)
+    }
+
+    .burger {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 0;
+      background: var(--mint);
+      border-radius: 50%;
+      cursor: pointer
+    }
+
+    .burger span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: var(--ink);
+      margin: 4px auto
+    }
+
+    /* hero – wyśrodkowany */
+    .hero {
+      padding: 150px 0 90px;
+      text-align: center;
+      background: radial-gradient(900px 420px at 50% -10%, var(--mint), transparent 70%), radial-gradient(600px 300px at 90% 40%, var(--sky), transparent 70%)
+    }
+
+    .pill {
+      display: inline-flex;
+      gap: .5rem;
+      align-items: center;
+      background: #fff;
+      border: 1px solid var(--line);
+      padding: .4rem 1rem;
+      border-radius: 999px;
+      font-size: .88rem;
+      font-weight: 600;
+      color: var(--teal-d)
+    }
+
+    .pill i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--teal);
+      box-shadow: 0 0 0 4px rgba(15, 118, 110, .2)
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 6.4vw, 5rem);
+      max-width: 900px;
+      margin: 1.4rem auto 1.2rem;
+      letter-spacing: -.5px
+    }
+
+    .hero p.lead {
+      max-width: 600px;
+      margin: 0 auto 2.2rem;
+      color: var(--mut);
+      font-size: 1.15rem
+    }
+
+    /* tabs */
+    .tabs {
+      max-width: 880px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      box-shadow: 0 30px 60px -36px rgba(12, 43, 58, .45);
+      text-align: left;
+      overflow: hidden
+    }
+
+    .tl {
+      display: flex;
+      overflow-x: auto;
+      background: var(--sky);
+      padding: .45rem;
+      gap: .3rem;
+      scrollbar-width: none
+    }
+
+    .tl button {
+      flex: 1;
+      min-width: max-content;
+      border: 0;
+      background: transparent;
+      padding: .8rem 1.1rem;
+      border-radius: 16px;
+      font: 600 .95rem 'Plus Jakarta Sans';
+      color: var(--mut);
+      cursor: pointer;
+      transition: .2s
+    }
+
+    .tl button[aria-selected=true] {
+      background: #fff;
+      color: var(--teal-d);
+      box-shadow: 0 4px 12px -6px rgba(12, 43, 58, .35)
+    }
+
+    .tp {
+      display: none;
+      padding: 2rem;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 2rem;
+      align-items: center;
+      animation: fade .45s
+    }
+
+    .tp.on {
+      display: grid
+    }
+
+    @keyframes fade {
+      from {
+        opacity: 0;
+        transform: translateY(10px)
+      }
+    }
+
+    .tp h3 {
+      font-size: 1.9rem;
+      margin-bottom: .5rem
+    }
+
+    .tp p {
+      color: var(--mut);
+      margin-bottom: 1rem
+    }
+
+    .tp ul {
+      list-style: none;
+      display: grid;
+      gap: .5rem;
+      margin-bottom: 1.4rem
+    }
+
+    .tp li:before {
+      content: "✓";
+      color: var(--teal);
+      font-weight: 700;
+      margin-right: .6rem
+    }
+
+    .price {
+      background: var(--mint);
+      border-radius: 18px;
+      padding: 1.5rem;
+      text-align: center
+    }
+
+    .price small {
+      color: var(--mut)
+    }
+
+    .price b {
+      display: block;
+      font: 600 2.8rem 'Newsreader';
+      color: var(--teal-d);
+      line-height: 1.1
+    }
+
+    section {
+      padding: 100px 0
+    }
+
+    .h2 {
+      font-size: clamp(2.1rem, 4.4vw, 3.3rem);
+      letter-spacing: -.3px
+    }
+
+    .sub {
+      color: var(--mut);
+      max-width: 560px;
+      margin-top: .8rem;
+      font-size: 1.08rem
+    }
+
+    /* why: naprzemienne wiersze */
+    .why {
+      display: grid;
+      gap: 3.5rem;
+      margin-top: 3.5rem
+    }
+
+    .why .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5rem;
+      align-items: center
+    }
+
+    .why .row:nth-child(even) .txt {
+      order: 2
+    }
+
+    .why h3 {
+      font-size: 2rem;
+      margin-bottom: .7rem
+    }
+
+    .why p {
+      color: var(--mut)
+    }
+
+    .art {
+      background: linear-gradient(145deg, var(--mint), var(--sky));
+      border-radius: 28px;
+      aspect-ratio: 5/4;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line)
+    }
+
+    /* steps */
+    .band {
+      background: var(--ink);
+      color: #fff;
+      border-radius: 36px;
+      width: min(1200px, 96%);
+      margin-inline: auto;
+      padding: 80px 0
+    }
+
+    .band .sub {
+      color: #a9c2cf
+    }
+
+    .sgrid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.4rem;
+      margin-top: 2.8rem
+    }
+
+    .sc {
+      background: rgba(255, 255, 255, .06);
+      border: 1px solid rgba(255, 255, 255, .12);
+      border-radius: 20px;
+      padding: 1.8rem
+    }
+
+    .sc b {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--ink);
+      margin-bottom: 1rem;
+      font-weight: 700
+    }
+
+    .sc h3 {
+      font-size: 1.5rem;
+      margin-bottom: .4rem
+    }
+
+    .sc p {
+      color: #a9c2cf;
+      font-size: .97rem
+    }
+
+    /* opinie */
+    .opin {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.4rem;
+      margin-top: 3rem
+    }
+
+    .op {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 1.8rem
+    }
+
+    .op .st {
+      color: var(--gold);
+      letter-spacing: 3px
+    }
+
+    .op p {
+      margin: .8rem 0 1.2rem;
+      font-family: 'Newsreader';
+      font-size: 1.2rem;
+      line-height: 1.45
+    }
+
+    .op span {
+      color: var(--mut);
+      font-size: .9rem
+    }
+
+    /* faq */
+    .faq {
+      max-width: 780px;
+      margin: 2.5rem auto 0;
+      display: grid;
+      gap: .8rem
+    }
+
+    details {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1.2rem 1.5rem;
+      transition: .2s
+    }
+
+    details[open] {
+      border-color: var(--teal);
+      box-shadow: 0 14px 30px -22px rgba(15, 118, 110, .7)
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem
+    }
+
+    summary::-webkit-details-marker {
+      display: none
+    }
+
+    summary:after {
+      content: "+";
+      font-size: 1.5rem;
+      line-height: 1;
+      color: var(--teal);
+      transition: .25s
+    }
+
+    details[open] summary:after {
+      transform: rotate(45deg)
+    }
+
+    details p {
+      color: var(--mut);
+      margin-top: .8rem
+    }
+
+    /* contact */
+    .cbox {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 40px 70px -46px rgba(12, 43, 58, .5)
+    }
+
+    .cl {
+      background: linear-gradient(160deg, var(--teal), var(--teal-d));
+      color: #fff;
+      padding: 3rem
+    }
+
+    .cl p {
+      color: #cdeae6;
+      margin: .8rem 0 2rem
+    }
+
+    .cl div {
+      display: flex;
+      gap: .9rem;
+      margin-bottom: 1.1rem;
+      align-items: flex-start
+    }
+
+    form {
+      padding: 3rem;
+      display: grid;
+      gap: 1rem
+    }
+
+    .f2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem
+    }
+
+    label {
+      display: grid;
+      gap: .35rem;
+      font-weight: 600;
+      font-size: .9rem
+    }
+
+    input,
+    select,
+    textarea {
+      font: inherit;
+      font-weight: 400;
+      padding: .85rem 1rem;
+      border: 1.5px solid var(--line);
+      border-radius: 14px;
+      background: var(--bg);
+      color: var(--ink);
+      width: 100%
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--teal);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(15, 118, 110, .15)
+    }
+
+    .chk {
+      display: flex;
+      gap: .6rem;
+      font-weight: 400;
+      font-size: .85rem;
+      color: var(--mut);
+      align-items: flex-start
+    }
+
+    .chk input {
+      width: auto;
+      margin-top: .25rem
+    }
+
+    footer {
+      padding: 50px 0 36px;
+      font-size: .9rem;
+      color: var(--mut)
+    }
+
+    .ft {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-bottom: 1.6rem
+    }
+
+    .ft nav {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap
+    }
+
+    .ft a:hover {
+      color: var(--teal)
+    }
+
+    .disc {
+      border-top: 1px solid var(--line);
+      padding-top: 1.4rem
+    }
+
+    #toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 150%);
+      background: var(--ink);
+      color: #fff;
+      padding: 1rem 1.5rem;
+      border-radius: 16px;
+      z-index: 99;
+      transition: .4s;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, .3);
+      max-width: 92vw;
+      border-bottom: 3px solid var(--gold)
+    }
+
+    #toast.show {
+      transform: translate(-50%, 0)
+    }
+
+    .rl,
+    .rr,
+    .ru {
+      opacity: 0;
+      transition: opacity .9s ease, transform .9s cubic-bezier(.2, .7, .2, 1)
+    }
+
+    .rl {
+      transform: translateX(-70px)
+    }
+
+    .rr {
+      transform: translateX(70px)
+    }
+
+    .ru {
+      transform: translateY(36px)
+    }
+
+    .in {
+      opacity: 1;
+      transform: none
+    }
+
+    @media(max-width:900px) {
+
+      .tp.on,
+      .why .row,
+      .cbox {
+        grid-template-columns: 1fr
+      }
+
+      .why .row:nth-child(even) .txt {
+        order: 0
+      }
+
+      .sgrid,
+      .opin {
+        grid-template-columns: 1fr
+      }
+
+      .cl,
+      form {
+        padding: 2rem
+      }
+    }
+
+    @media(max-width:820px) {
+      .burger {
+        display: block
+      }
+
+      .menu {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        right: 0;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 1.3rem;
+        gap: 1rem;
+        display: none;
+        text-align: center
+      }
+
+      .menu.open {
+        display: flex
+      }
+
+      section {
+        padding: 64px 0
+      }
+
+      .hero {
+        padding-top: 120px
+      }
+    }
+
+    @media(max-width:560px) {
+      .f2 {
+        grid-template-columns: 1fr
+      }
+
+      .tp {
+        padding: 1.4rem
+      }
+
+      .rl,
+      .rr {
+        transform: translateY(30px)
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      * {
+        animation: none !important;
+        transition: none !important
+      }
+
+      .rl,
+      .rr,
+      .ru {
+        opacity: 1;
+        transform: none
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="nav">
+      <a class="logo" href="#top" aria-label="Ostoja – strona główna"><svg width="30" height="30" viewBox="0 0 32 32">
+          <path d="M16 2l12 5v8c0 8-5 13-12 15C9 28 4 23 4 15V7z" fill="#0F766E" />
+          <path d="M10 16l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" />
+        </svg>Ostoja</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="menu" id="menu" aria-label="Główna nawigacja"><a href="#oferta">Oferta</a><a href="#dlaczego">Dlaczego
+          my</a><a href="#opinie">Opinie</a><a href="#faq">FAQ</a><a class="btn btn-p" href="#kontakt">Bezpłatna
+          wycena</a></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="h1">
+      <div class="wrap">
+        <span class="pill ru"><i></i>Porównujemy oferty 20 towarzystw</span>
+        <h1 id="h1" class="ru">Ubezpieczenie, które zadziała, gdy będzie Ci potrzebne</h1>
+        <p class="lead ru">Niezależni doradcy dobierają ochronę do Twojego życia – bez ukrytych klauzul i bez presji.
+          Zapłacisz tyle samo co u ubezpieczyciela, a pomoc dostaniesz od nas.</p>
+        <div class="tabs ru" id="oferta">
+          <div class="tl" role="tablist" aria-label="Rodzaje ubezpieczeń">
+            <button role="tab" aria-selected="true" aria-controls="p1" id="t1">Auto</button>
+            <button role="tab" aria-selected="false" aria-controls="p2" id="t2">Dom i mieszkanie</button>
+            <button role="tab" aria-selected="false" aria-controls="p3" id="t3">Życie i zdrowie</button>
+            <button role="tab" aria-selected="false" aria-controls="p4" id="t4">Firma</button>
+          </div>
+          <div class="tp on" role="tabpanel" id="p1" aria-labelledby="t1">
+            <div>
+              <h3>OC, AC i assistance</h3>
+              <p>Sprawdzamy ceny i zakresy w jednej rozmowie. Likwidację szkody prowadzimy za Ciebie.</p>
+              <ul>
+                <li>Auto zastępcze bez limitu dni</li>
+                <li>Szkoda całkowita – wypłata z faktury</li>
+                <li>Zniżki za bezszkodową jazdę</li>
+              </ul><a class="btn btn-p" href="#kontakt">Wyceń auto</a>
+            </div>
+            <div class="price"><small>przykładowa składka OC+AC od</small><b>118 zł</b><small>miesięcznie · dane
+                przykładowe</small></div>
+          </div>
+          <div class="tp" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+            <div>
+              <h3>Ochrona domu i majątku</h3>
+              <p>Od zalania sąsiadów po kradzież z włamaniem – ubezpieczamy to, co budowałeś latami.</p>
+              <ul>
+                <li>Suma ubezpieczenia według wartości odtworzeniowej</li>
+                <li>OC w życiu prywatnym w pakiecie</li>
+                <li>Ochrona od zdarzeń atmosferycznych</li>
+              </ul><a class="btn btn-p" href="#kontakt">Wyceń dom</a>
+            </div>
+            <div class="price"><small>przykładowa składka od</small><b>29 zł</b><small>miesięcznie · dane
+                przykładowe</small></div>
+          </div>
+          <div class="tp" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+            <div>
+              <h3>Bezpieczeństwo najbliższych</h3>
+              <p>Ubezpieczenia na życie, od poważnych zachorowań i niezdolności do pracy dopasowane do rodziny.</p>
+              <ul>
+                <li>Świadczenie wypłacane bez zbędnej zwłoki</li>
+                <li>Opcja zabezpieczenia kredytu</li>
+                <li>Pakiety medyczne dla całej rodziny</li>
+              </ul><a class="btn btn-p" href="#kontakt">Porozmawiaj z doradcą</a>
+            </div>
+            <div class="price"><small>przykładowa składka od</small><b>45 zł</b><small>miesięcznie · dane
+                przykładowe</small></div>
+          </div>
+          <div class="tp" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+            <div>
+              <h3>Ubezpieczenia dla biznesu</h3>
+              <p>Majątek firmy, OC działalności, flota i cyber – jedna polisa zamiast pięciu.</p>
+              <ul>
+                <li>OC zawodowe dla specjalistów i usług</li>
+                <li>Ubezpieczenie od utraty zysku</li>
+                <li>Cyber: ochrona przed skutkami ataków</li>
+              </ul><a class="btn btn-p" href="#kontakt">Zapytaj o ofertę</a>
+            </div>
+            <div class="price"><small>przykładowa składka od</small><b>89 zł</b><small>miesięcznie · dane
+                przykładowe</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dlaczego" aria-labelledby="h-dl">
+      <div class="wrap">
+        <h2 class="h2 rl" id="h-dl">Agent, który pracuje dla Ciebie, nie dla towarzystwa</h2>
+        <p class="sub rl">Nie jesteśmy związani z jednym ubezpieczycielem, więc możemy powiedzieć: ta oferta jest
+          gorsza.</p>
+        <div class="why">
+          <div class="row">
+            <div class="txt rl">
+              <h3>Jedno porównanie zamiast dwudziestu stron</h3>
+              <p>Zbieramy oferty 20 towarzystw i pokazujemy różnice w prostych słowach: co jest wyłączone, jaki jest
+                udział własny i ile naprawdę zapłacisz.</p>
+            </div>
+            <div class="art rr"><svg width="260" viewBox="0 0 260 200" aria-hidden="true">
+                <rect x="20" y="20" width="220" height="40" rx="12" fill="#fff" stroke="#D6E3E6" />
+                <rect x="20" y="80" width="220" height="40" rx="12" fill="#fff" stroke="#0F766E" stroke-width="2.5" />
+                <rect x="20" y="140" width="220" height="40" rx="12" fill="#fff" stroke="#D6E3E6" />
+                <circle cx="46" cy="100" r="9" fill="#0F766E" />
+                <rect x="66" y="94" width="90" height="12" rx="6" fill="#0C2B3A" opacity=".8" />
+                <rect x="190" y="94" width="36" height="12" rx="6" fill="#F2B84B" />
+                <rect x="66" y="34" width="70" height="12" rx="6" fill="#B7C9CF" />
+                <rect x="66" y="154" width="80" height="12" rx="6" fill="#B7C9CF" />
+              </svg></div>
+          </div>
+          <div class="row">
+            <div class="txt rr">
+              <h3>Szkoda? Dzwonisz do nas, nie na infolinię</h3>
+              <p>Prowadzimy zgłoszenie, pilnujemy terminów i negocjujemy z likwidatorem. Średni czas wypłaty naszych
+                klientów to 9 dni roboczych.</p>
+            </div>
+            <div class="art rl"><svg width="230" viewBox="0 0 230 200" aria-hidden="true">
+                <path d="M115 10l85 35v55c0 55-38 85-85 98-47-13-85-43-85-98V45z" fill="#0F766E" />
+                <path d="M75 100l28 28 54-62" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="band">
+      <div class="wrap">
+        <h2 class="h2 rl">Ochrona w trzech rozmowach</h2>
+        <p class="sub rl">Cały proces możesz załatwić zdalnie, w dogodnych dla siebie godzinach.</p>
+        <div class="sgrid">
+          <div class="sc rl"><b>1</b>
+            <h3>Poznajemy Twoją sytuację</h3>
+            <p>15-minutowa rozmowa: majątek, rodzina, ryzyka, których się obawiasz.</p>
+          </div>
+          <div class="sc ru"><b>2</b>
+            <h3>Przedstawiamy trzy warianty</h3>
+            <p>Dostajesz porównanie z rekomendacją i uzasadnieniem w zrozumiałym języku.</p>
+          </div>
+          <div class="sc rr"><b>3</b>
+            <h3>Podpisujesz online</h3>
+            <p>Polisa trafia na Twój e-mail, a przypomnienie o odnowieniu – na telefon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="opinie" aria-labelledby="h-op">
+      <div class="wrap">
+        <h2 class="h2 rl" id="h-op">Klienci o współpracy (opinie przykładowe)</h2>
+        <div class="opin">
+          <figure class="op rl">
+            <div class="st" aria-label="5 na 5 gwiazdek">★★★★★</div>
+            <p>„Po wypadku nie musiałem nic wypełniać. Doradca zrobił wszystko, a pieniądze miałem po dwóch tygodniach.”
+            </p><span>Marek T., kierowca zawodowy</span>
+          </figure>
+          <figure class="op ru">
+            <div class="st" aria-label="5 na 5 gwiazdek">★★★★★</div>
+            <p>„Zamiast trzech polis mam jedną. Zaoszczędziłam prawie 900 zł rocznie i wreszcie rozumiem, co kupiłam.”
+            </p><span>Joanna W., właścicielka sklepu</span>
+          </figure>
+          <figure class="op rr">
+            <div class="st" aria-label="5 na 5 gwiazdek">★★★★★</div>
+            <p>„Pomogli mi ubezpieczyć firmę IT razem z cyberochroną. Konkretnie, bez straszenia i bez zbędnych
+              dodatków.”</p><span>Piotr K., współwłaściciel software house'u</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="h-faq" style="padding-top:20px">
+      <div class="wrap">
+        <h2 class="h2 rl" id="h-faq" style="text-align:center">Najczęstsze pytania</h2>
+        <div class="faq ru">
+          <details open>
+            <summary>Czy korzystanie z agencji kosztuje więcej?</summary>
+            <p>Nie. Składka jest taka sama jak w oddziale towarzystwa, a prowizję otrzymujemy od ubezpieczyciela.</p>
+          </details>
+          <details>
+            <summary>Jak szybko dostanę wycenę?</summary>
+            <p>W większości przypadków tego samego dnia roboczego, a wycenę auta nawet w ciągu godziny.</p>
+          </details>
+          <details>
+            <summary>Czy pomagacie przy szkodach?</summary>
+            <p>Tak. Zgłaszamy szkodę, pilnujemy dokumentów i terminów oraz komunikujemy się z likwidatorem.</p>
+          </details>
+          <details>
+            <summary>Czy mogę przenieść obecną polisę?</summary>
+            <p>Oczywiście. Sprawdzimy warunki wypowiedzenia i zadbamy, by nie było przerwy w ochronie.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" aria-labelledby="h-k" style="padding-top:40px">
+      <div class="wrap">
+        <div class="cbox ru">
+          <div class="cl">
+            <h2 class="h2" id="h-k" style="font-size:2.4rem">Bezpłatna wycena</h2>
+            <p>Zostaw dane, a doradca skontaktuje się z Tobą w ciągu jednego dnia roboczego.</p>
+            <div><svg width="22" height="22" fill="none" stroke="#F2B84B" stroke-width="2">
+                <path d="M4 3h4l2 5-2.5 1.5a10 10 0 005 5L14 12l5 2v4a2 2 0 01-2 2A16 16 0 012 5a2 2 0 012-2z" />
+              </svg><span>+48 000 000 000<br><small>pn–pt 8:00–18:00</small></span></div>
+            <div><svg width="22" height="22" fill="none" stroke="#F2B84B" stroke-width="2">
+                <rect x="2" y="4" width="18" height="14" rx="2" />
+                <path d="M2 6l9 6 9-6" />
+              </svg><span>biuro@ostoja.example</span></div>
+            <div><svg width="22" height="22" fill="none" stroke="#F2B84B" stroke-width="2">
+                <path d="M11 20s7-6 7-11a7 7 0 00-14 0c0 5 7 11 7 11z" />
+                <circle cx="11" cy="9" r="2.5" />
+              </svg><span>ul. Przykładowa 1, 00-000 Miasto<br><small>adres fikcyjny</small></span></div>
+          </div>
+          <form aria-label="Formularz wyceny">
+            <div class="f2"><label>Imię<input required placeholder="Anna"></label><label>Telefon<input type="tel"
+                  required placeholder="+48 …"></label></div>
+            <label>E-mail<input type="email" required placeholder="anna@example.com"></label>
+            <label>Interesuje mnie<select>
+                <option>Ubezpieczenie auta</option>
+                <option>Dom / mieszkanie</option>
+                <option>Życie i zdrowie</option>
+                <option>Ubezpieczenie firmy</option>
+              </select></label>
+            <label>Wiadomość (opcjonalnie)<textarea rows="3"
+                placeholder="Napisz, co chcesz ubezpieczyć"></textarea></label>
+            <label class="chk"><input type="checkbox" required>Wyrażam zgodę na kontakt w sprawie wyceny (formularz
+              demonstracyjny).</label>
+            <button class="btn btn-p" type="submit">Wyślij zapytanie</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="ft">
+        <div class="logo" style="color:var(--ink)">Ostoja</div>
+        <nav aria-label="Stopka"><a href="#oferta">Oferta</a><a href="#faq">FAQ</a><a href="#" data-demo>Polityka
+            prywatności</a><a href="#" data-demo>Informacja o agencie</a></nav>
+      </div>
+      <p class="disc"><strong>Strona pokazowa.</strong> Agencja „Ostoja” nie istnieje. Wszelkie informacje, ceny, opinie
+        i dane teleadresowe na tej stronie są nieprawdziwe i służą wyłącznie prezentacji projektu. Nie stanowią oferty w
+        rozumieniu przepisów prawa. © 2026 Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+  <div id="toast" role="status" aria-live="polite">To strona pokazowa – ta funkcja jest nieaktywna.</div>
+  <script>
+    const toast = document.getElementById('toast'); let tt;
+    function demo() { toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 3800) }
+    document.addEventListener('click', e => { if (e.target.closest('[data-demo]')) { e.preventDefault(); demo() } });
+    document.querySelectorAll('form').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); demo() }));
+    const b = document.querySelector('.burger'), m = document.getElementById('menu');
+    b.addEventListener('click', () => { const o = m.classList.toggle('open'); b.setAttribute('aria-expanded', o) });
+    m.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { m.classList.remove('open'); b.setAttribute('aria-expanded', false) }));
+    const tabs = [...document.querySelectorAll('[role=tab]')], panels = [...document.querySelectorAll('[role=tabpanel]')];
+    tabs.forEach((t, i) => t.addEventListener('click', () => { tabs.forEach((x, j) => { x.setAttribute('aria-selected', i === j); panels[j].classList.toggle('on', i === j); panels[j].hidden = i !== j }) }));
+    const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target) } }), { threshold: .12 });
+    document.querySelectorAll('.rl,.rr,.ru').forEach(el => io.observe(el));
+  </script>
+</body>
+
+</html>
