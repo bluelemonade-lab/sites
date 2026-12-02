@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nordtrans Logistics – transport międzynarodowy i spedycja | Strona pokazowa</title>
+    <meta name="description"
+        content="Nordtrans Logistics – transport drobnicowy i całopojazdowy, spedycja międzynarodowa, magazynowanie i śledzenie przesyłek 24/7. Strona demonstracyjna – dane fikcyjne.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0B1F3A">
+    <link rel="canonical" href="https://www.example.com/nordtrans/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nordtrans Logistics – transport i spedycja">
+    <meta property="og:description"
+        content="Ładunek dotrze na czas. Transport międzynarodowy, magazyny, śledzenie 24/7.">
+    <meta property="og:locale" content="pl_PL">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1F3A'/%3E%3Cpath d='M7 22V10l9 8V10l9 12' stroke='%23F5A524' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MovingCompany","name":"Nordtrans Logistics (strona pokazowa)","description":"Transport międzynarodowy, spedycja i magazynowanie.","url":"https://www.example.com/nordtrans/","telephone":"+48 000 000 000","areaServed":"Europa"}
+</script>
+    <style>
+        :root {
+            --navy: #0B1F3A;
+            --navy2: #12305A;
+            --amber: #F5A524;
+            --amber-d: #D98B0B;
+            --steel: #5B6B7F;
+            --mist: #EEF2F6;
+            --line: #D9E1EA;
+            --white: #fff;
+            --r: 14px
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 76px
+        }
+
+        body {
+            font-family: 'Barlow', system-ui, sans-serif;
+            color: var(--navy);
+            background: #fff;
+            line-height: 1.6;
+            overflow-x: clip;
+            -webkit-font-smoothing: antialiased
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Barlow Condensed', sans-serif;
+            line-height: 1.05;
+            letter-spacing: .2px
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        img,
+        svg {
+            max-width: 100%;
+            display: block
+        }
+
+        .wrap {
+            width: min(1180px, 92%);
+            margin-inline: auto
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--amber);
+            outline-offset: 3px
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            padding: .9rem 1.6rem;
+            border-radius: 10px;
+            font-weight: 600;
+            border: 2px solid transparent;
+            cursor: pointer;
+            font: inherit;
+            font-weight: 600;
+            transition: .25s
+        }
+
+        .btn-a {
+            background: var(--amber);
+            color: var(--navy)
+        }
+
+        .btn-a:hover {
+            background: #ffb93f;
+            transform: translateY(-2px)
+        }
+
+        .btn-o {
+            border-color: rgba(255, 255, 255, .35);
+            color: #fff
+        }
+
+        .btn-o:hover {
+            background: rgba(255, 255, 255, .1)
+        }
+
+        /* header */
+        header {
+            position: fixed;
+            inset: 0 0 auto;
+            z-index: 50;
+            background: rgba(11, 31, 58, .92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, .08)
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 70px
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: .6rem;
+            color: #fff;
+            font-family: 'Barlow Condensed';
+            font-weight: 800;
+            font-size: 1.6rem
+        }
+
+        .logo i {
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            background: var(--amber);
+            display: grid;
+            place-items: center
+        }
+
+        .menu {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            color: #cfd9e6;
+            font-weight: 500
+        }
+
+        .menu a:hover {
+            color: var(--amber)
+        }
+
+        .burger {
+            display: none;
+            background: none;
+            border: 0;
+            color: #fff;
+            width: 44px;
+            height: 44px;
+            cursor: pointer
+        }
+
+        .burger span {
+            display: block;
+            height: 3px;
+            background: currentColor;
+            margin: 6px 8px;
+            border-radius: 2px;
+            transition: .3s
+        }
+
+        /* hero */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #071528 0%, var(--navy) 50%, var(--navy2) 100%);
+            color: #fff;
+            padding: 150px 0 0;
+            overflow: hidden
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            gap: 3rem;
+            align-items: center;
+            padding-bottom: 70px
+        }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 7vw, 5.6rem);
+            font-weight: 800;
+            text-transform: uppercase
+        }
+
+        .hero h1 em {
+            font-style: normal;
+            color: var(--amber)
+        }
+
+        .hero p {
+            max-width: 520px;
+            margin: 1.4rem 0 2rem;
+            color: #b9c7d8;
+            font-size: 1.15rem
+        }
+
+        .cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap
+        }
+
+        .road {
+            position: relative;
+            height: 56px;
+            background: #08162B;
+            border-top: 4px solid var(--amber)
+        }
+
+        .road:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 50%;
+            height: 4px;
+            background: repeating-linear-gradient(90deg, #fff 0 40px, transparent 40px 80px);
+            animation: dash 3s linear infinite;
+            opacity: .6
+        }
+
+        @keyframes dash {
+            to {
+                background-position: -80px 0
+            }
+        }
+
+        .truck {
+            animation: float 5s ease-in-out infinite
+        }
+
+        @keyframes float {
+            50% {
+                transform: translateY(-8px)
+            }
+        }
+
+        /* stats */
+        .stats {
+            background: var(--amber);
+            color: var(--navy)
+        }
+
+        .stats .wrap {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            padding: 2rem 0
+        }
+
+        .stat {
+            text-align: center
+        }
+
+        .stat b {
+            display: block;
+            font-family: 'Barlow Condensed';
+            font-size: 3rem;
+            font-weight: 800;
+            line-height: 1
+        }
+
+        .stat span {
+            font-weight: 600
+        }
+
+        section {
+            padding: 96px 0
+        }
+
+        .head {
+            max-width: 640px;
+            margin-bottom: 3rem
+        }
+
+        .head h2 {
+            font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+            font-weight: 800;
+            text-transform: uppercase
+        }
+
+        .head p {
+            color: var(--steel);
+            margin-top: .8rem;
+            font-size: 1.1rem
+        }
+
+        /* services */
+        .svc {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.2rem
+        }
+
+        .card {
+            background: var(--mist);
+            border-radius: var(--r);
+            padding: 2rem 1.6rem;
+            border-bottom: 4px solid transparent;
+            transition: .3s
+        }
+
+        .card:hover {
+            border-color: var(--amber);
+            background: #fff;
+            box-shadow: 0 18px 40px -18px rgba(11, 31, 58, .35);
+            transform: translateY(-6px)
+        }
+
+        .ico {
+            width: 54px;
+            height: 54px;
+            border-radius: 12px;
+            background: var(--navy);
+            display: grid;
+            place-items: center;
+            margin-bottom: 1.2rem
+        }
+
+        .card h3 {
+            font-size: 1.7rem;
+            margin-bottom: .5rem
+        }
+
+        .card p {
+            color: var(--steel)
+        }
+
+        /* process */
+        .proc {
+            background: var(--navy);
+            color: #fff
+        }
+
+        .proc .head p {
+            color: #a9b8cb
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            counter-reset: s;
+            position: relative
+        }
+
+        .step {
+            position: relative;
+            padding-top: 4.5rem
+        }
+
+        .step:before {
+            counter-increment: s;
+            content: counter(s);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: var(--amber);
+            color: var(--navy);
+            display: grid;
+            place-items: center;
+            font: 800 1.6rem 'Barlow Condensed'
+        }
+
+        .step:after {
+            content: "";
+            position: absolute;
+            top: 26px;
+            left: 62px;
+            right: -10px;
+            border-top: 2px dashed rgba(255, 255, 255, .25)
+        }
+
+        .step:last-child:after {
+            display: none
+        }
+
+        .step h3 {
+            font-size: 1.5rem;
+            margin-bottom: .4rem
+        }
+
+        .step p {
+            color: #a9b8cb
+        }
+
+        /* fleet */
+        .fleet {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center
+        }
+
+        .fleet ul {
+            list-style: none;
+            display: grid;
+            gap: .9rem;
+            margin: 1.5rem 0 2rem
+        }
+
+        .fleet li {
+            display: flex;
+            gap: .8rem;
+            align-items: flex-start
+        }
+
+        .fleet li:before {
+            content: "";
+            flex: none;
+            width: 22px;
+            height: 22px;
+            margin-top: 3px;
+            border-radius: 50%;
+            background: var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' stroke='%230B1F3A' stroke-width='3' fill='none'/%3E%3C/svg%3E") center/16px no-repeat
+        }
+
+        .panel {
+            background: var(--mist);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid var(--line)
+        }
+
+        .bar {
+            margin: 1rem 0
+        }
+
+        .bar div {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            margin-bottom: .35rem
+        }
+
+        .bar i {
+            display: block;
+            height: 10px;
+            background: #fff;
+            border-radius: 6px;
+            overflow: hidden
+        }
+
+        .bar i b {
+            display: block;
+            height: 100%;
+            width: 0;
+            background: linear-gradient(90deg, var(--navy2), var(--amber));
+            border-radius: 6px;
+            transition: width 1.4s cubic-bezier(.2, .7, .2, 1)
+        }
+
+        .in .bar i b {
+            width: var(--w)
+        }
+
+        /* contact */
+        .contact {
+            background: var(--mist)
+        }
+
+        .cgrid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 2.5rem
+        }
+
+        .info {
+            display: grid;
+            gap: 1rem;
+            margin: 1.5rem 0
+        }
+
+        .info div {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            background: #fff;
+            padding: 1rem 1.2rem;
+            border-radius: 12px
+        }
+
+        .info svg {
+            flex: none
+        }
+
+        .map {
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            height: 280px;
+            background: #cfe0ee
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 100%;
+            border: 0
+        }
+
+        form {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 24px 50px -28px rgba(11, 31, 58, .4);
+            display: grid;
+            gap: 1rem
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem
+        }
+
+        label {
+            font-weight: 600;
+            font-size: .9rem;
+            display: grid;
+            gap: .35rem
+        }
+
+        input,
+        select,
+        textarea {
+            font: inherit;
+            padding: .8rem 1rem;
+            border: 1.5px solid var(--line);
+            border-radius: 10px;
+            background: #fff;
+            color: var(--navy);
+            width: 100%
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--amber);
+            box-shadow: 0 0 0 4px rgba(245, 165, 36, .2)
+        }
+
+        footer {
+            background: #071528;
+            color: #9fb0c5;
+            padding: 3rem 0 2rem;
+            font-size: .92rem
+        }
+
+        .fgrid {
+            display: flex;
+            justify-content: space-between;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem
+        }
+
+        .fgrid nav {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap
+        }
+
+        .fgrid a:hover {
+            color: var(--amber)
+        }
+
+        .disc {
+            border-top: 1px solid rgba(255, 255, 255, .12);
+            padding-top: 1.5rem
+        }
+
+        .disc strong {
+            color: #fff
+        }
+
+        /* toast + reveal */
+        #toast {
+            position: fixed;
+            left: 50%;
+            bottom: 24px;
+            transform: translate(-50%, 140%);
+            background: var(--navy);
+            color: #fff;
+            border-left: 5px solid var(--amber);
+            padding: 1rem 1.4rem;
+            border-radius: 10px;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, .35);
+            z-index: 99;
+            transition: .4s;
+            max-width: 92vw
+        }
+
+        #toast.show {
+            transform: translate(-50%, 0)
+        }
+
+        .rl,
+        .rr,
+        .ru {
+            opacity: 0;
+            transition: opacity .9s ease, transform .9s cubic-bezier(.2, .7, .2, 1)
+        }
+
+        .rl {
+            transform: translateX(-80px)
+        }
+
+        .rr {
+            transform: translateX(80px)
+        }
+
+        .ru {
+            transform: translateY(40px)
+        }
+
+        .in {
+            opacity: 1;
+            transform: none
+        }
+
+        @media(max-width:980px) {
+
+            .svc,
+            .steps {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .hero-grid,
+            .fleet,
+            .cgrid {
+                grid-template-columns: 1fr
+            }
+
+            .stats .wrap {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .step:after {
+                display: none
+            }
+
+            .hero-art {
+                max-width: 480px
+            }
+        }
+
+        @media(max-width:780px) {
+            .burger {
+                display: block
+            }
+
+            .menu {
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: var(--navy);
+                flex-direction: column;
+                padding: 1.5rem;
+                gap: 1.2rem;
+                display: none;
+                border-bottom: 1px solid rgba(255, 255, 255, .1)
+            }
+
+            .menu.open {
+                display: flex
+            }
+
+            section {
+                padding: 64px 0
+            }
+
+            .hero {
+                padding-top: 110px
+            }
+        }
+
+        @media(max-width:560px) {
+
+            .svc,
+            .steps,
+            .row {
+                grid-template-columns: 1fr
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center
+            }
+
+            .rl,
+            .rr {
+                transform: translateX(0) translateY(30px)
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            * {
+                animation: none !important;
+                transition: none !important
+            }
+
+            .rl,
+            .rr,
+            .ru {
+                opacity: 1;
+                transform: none
+            }
+
+            .bar i b {
+                width: var(--w)
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap nav">
+            <a class="logo" href="#top" aria-label="Nordtrans – strona główna"><i><svg width="20" height="20"
+                        viewBox="0 0 24 24" fill="none" stroke="#0B1F3A" stroke-width="3">
+                        <path d="M4 19V5l16 14V5" />
+                    </svg></i>NORDTRANS</a>
+            <button class="burger" aria-label="Menu"
+                aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav class="menu" id="menu" aria-label="Główna nawigacja">
+                <a href="#uslugi">Usługi</a><a href="#proces">Jak działamy</a><a href="#flota">Flota</a><a
+                    href="#kontakt">Kontakt</a>
+                <a class="btn btn-a" href="#kontakt">Wycena</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero" aria-labelledby="h1">
+            <div class="wrap hero-grid">
+                <div class="rl">
+                    <h1 id="h1">Ładunek na czas.<br><em>Zawsze.</em></h1>
+                    <p>Transport całopojazdowy i drobnicowy po całej Europie. Własna flota, magazyny i śledzenie
+                        przesyłek w czasie rzeczywistym – bez niespodzianek po drodze.</p>
+                    <div class="cta"><a class="btn btn-a" href="#kontakt">Zapytaj o wycenę</a><a class="btn btn-o"
+                            href="#uslugi">Zobacz usługi</a></div>
+                </div>
+                <div class="hero-art rr">
+                    <svg class="truck" viewBox="0 0 520 300" role="img" aria-label="Ilustracja ciężarówki z naczepą">
+                        <defs>
+                            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0" stop-color="#1B4B8A" />
+                                <stop offset="1" stop-color="#12305A" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="300" cy="140" r="130" fill="#fff" opacity=".04" />
+                        <rect x="20" y="60" width="330" height="150" rx="10" fill="url(#g)" stroke="#2C69B5"
+                            stroke-width="2" />
+                        <rect x="20" y="170" width="330" height="14" fill="#F5A524" />
+                        <text x="60" y="140" font-family="Barlow Condensed" font-weight="800" font-size="44"
+                            fill="#fff">NORDTRANS</text>
+                        <path d="M350 100h80l50 52v58H350z" fill="#F5A524" />
+                        <path d="M368 112h52l32 36h-84z" fill="#0B1F3A" opacity=".85" />
+                        <rect x="20" y="210" width="460" height="14" rx="4" fill="#08162B" />
+                        <g fill="#08162B" stroke="#5B6B7F" stroke-width="5">
+                            <circle cx="90" cy="232" r="26" />
+                            <circle cx="160" cy="232" r="26" />
+                            <circle cx="420" cy="232" r="26" />
+                        </g>
+                        <g fill="#9fb0c5">
+                            <circle cx="90" cy="232" r="9" />
+                            <circle cx="160" cy="232" r="9" />
+                            <circle cx="420" cy="232" r="9" />
+                        </g>
+                        <circle cx="476" cy="190" r="7" fill="#fff" />
+                    </svg>
+                </div>
+            </div>
+            <div class="road" aria-hidden="true"></div>
+        </section>
+
+        <div class="stats">
+            <div class="wrap">
+                <div class="stat ru"><b data-n="18">0</b><span>lat doświadczenia</span></div>
+                <div class="stat ru"><b data-n="240">0</b><span>pojazdów we flocie</span></div>
+                <div class="stat ru"><b data-n="32">0</b><span>kraje w zasięgu</span></div>
+                <div class="stat ru"><b data-n="99">0</b><span>% dostaw na czas</span></div>
+            </div>
+        </div>
+
+        <section id="uslugi" aria-labelledby="h-uslugi">
+            <div class="wrap">
+                <div class="head rl">
+                    <h2 id="h-uslugi">Usługi, które trzymają łańcuch dostaw w ruchu</h2>
+                    <p>Od jednej palety do kontraktu rocznego – dobieramy rozwiązanie do Twojego ładunku i budżetu.</p>
+                </div>
+                <div class="svc">
+                    <article class="card rl">
+                        <div class="ico"><svg width="28" height="28" fill="none" stroke="#F5A524" stroke-width="2">
+                                <path d="M2 6h16v14H2zM18 10h6l3 4v6h-9" />
+                                <circle cx="8" cy="22" r="2.5" />
+                                <circle cx="22" cy="22" r="2.5" />
+                            </svg></div>
+                        <h3>Transport całopojazdowy</h3>
+                        <p>Pełne naczepy FTL, chłodnie i plandeki na trasach krajowych i międzynarodowych.</p>
+                    </article>
+                    <article class="card ru">
+                        <div class="ico"><svg width="28" height="28" fill="none" stroke="#F5A524" stroke-width="2">
+                                <path d="M3 9l11-6 11 6v12l-11 6-11-6zM3 9l11 6 11-6M14 15v12" />
+                            </svg></div>
+                        <h3>Drobnica i paletyzacja</h3>
+                        <p>Codzienne odbiory zbiorcze z gwarantowanym terminem dostawy w 24–72 h.</p>
+                    </article>
+                    <article class="card ru">
+                        <div class="ico"><svg width="28" height="28" fill="none" stroke="#F5A524" stroke-width="2">
+                                <path d="M2 12l12-9 12 9v13H2zM10 25v-8h8v8" />
+                            </svg></div>
+                        <h3>Magazyny i fulfillment</h3>
+                        <p>12 000 m² powierzchni, cross-docking, kompletacja zamówień i obsługa zwrotów.</p>
+                    </article>
+                    <article class="card rr">
+                        <div class="ico"><svg width="28" height="28" fill="none" stroke="#F5A524" stroke-width="2">
+                                <circle cx="14" cy="14" r="11" />
+                                <path d="M14 7v7l5 3" />
+                            </svg></div>
+                        <h3>Przesyłki ekspresowe</h3>
+                        <p>Pilne dostawy „na wczoraj”: kierowca dedykowany, odbiór w 2 godziny od zlecenia.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="proc" id="proces" aria-labelledby="h-proces">
+            <div class="wrap">
+                <div class="head rl">
+                    <h2 id="h-proces">Od zapytania do rozładunku w czterech krokach</h2>
+                    <p>Prosty proces i jeden opiekun, który zna Twój ładunek od pierwszego telefonu.</p>
+                </div>
+                <ol class="steps" style="list-style:none">
+                    <li class="step ru">
+                        <h3>Wycena w 2 godziny</h3>
+                        <p>Podajesz trasę, wagę i termin. My odpowiadamy ofertą z ceną stałą.</p>
+                    </li>
+                    <li class="step ru">
+                        <h3>Podstawienie auta</h3>
+                        <p>Dobieramy pojazd i kierowcę, potwierdzamy okno załadunku.</p>
+                    </li>
+                    <li class="step ru">
+                        <h3>Śledzenie GPS</h3>
+                        <p>Pozycja ładunku i szacowany czas dojazdu w panelu klienta 24/7.</p>
+                    </li>
+                    <li class="step ru">
+                        <h3>Dostawa i dokumenty</h3>
+                        <p>Elektroniczne CMR i potwierdzenie odbioru trafiają do Ciebie od razu.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="flota" aria-labelledby="h-flota">
+            <div class="wrap fleet">
+                <div class="rl">
+                    <h2 id="h-flota"
+                        style="font-size:clamp(2.2rem,4.5vw,3.4rem);font-weight:800;text-transform:uppercase">Nowoczesna
+                        flota, niższe emisje</h2>
+                    <ul>
+                        <li>Średni wiek pojazdów poniżej 3 lat, norma Euro 6</li>
+                        <li>Telematyka i monitoring temperatury w każdej chłodni</li>
+                        <li>Ubezpieczenie OCP do 1 000 000 € w standardzie</li>
+                        <li>Kierowcy z certyfikatem ADR i szkoleniem eco-driving</li>
+                    </ul>
+                    <a class="btn btn-a" href="#" data-demo>Pobierz ofertę PDF</a>
+                </div>
+                <div class="panel rr">
+                    <h3 style="font-size:1.8rem;margin-bottom:.5rem">Wskaźniki jakości 2026</h3>
+                    <div class="bar" style="--w:99%">
+                        <div><span>Dostawy na czas</span><span>99%</span></div><i><b style="--w:99%"></b></i>
+                    </div>
+                    <div class="bar">
+                        <div><span>Przesyłki bez uszkodzeń</span><span>99,7%</span></div><i><b
+                                style="--w:99.7%"></b></i>
+                    </div>
+                    <div class="bar">
+                        <div><span>Pojazdy w normie Euro 6</span><span>100%</span></div><i><b style="--w:100%"></b></i>
+                    </div>
+                    <div class="bar">
+                        <div><span>Zadowolenie klientów</span><span>96%</span></div><i><b style="--w:96%"></b></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="kontakt" aria-labelledby="h-kontakt">
+            <div class="wrap cgrid">
+                <div class="rl">
+                    <h2 id="h-kontakt"
+                        style="font-size:clamp(2.2rem,4.5vw,3.4rem);font-weight:800;text-transform:uppercase">Zaplanujmy
+                        Twój transport</h2>
+                    <p style="color:var(--steel);margin-top:.8rem">Opisz ładunek – odpiszemy z wyceną w ciągu 2 godzin
+                        roboczych.</p>
+                    <div class="info">
+                        <div><svg width="26" height="26" fill="none" stroke="#D98B0B" stroke-width="2">
+                                <path
+                                    d="M5 4h5l2 6-3 2a12 12 0 006 6l2-3 6 2v5a2 2 0 01-2 2A19 19 0 013 6a2 2 0 012-2z" />
+                            </svg><span><b>+48 000 000 000</b><br>pn–pt 6:00–20:00</span></div>
+                        <div><svg width="26" height="26" fill="none" stroke="#D98B0B" stroke-width="2">
+                                <rect x="3" y="5" width="20" height="15" rx="2" />
+                                <path d="M3 7l10 7 10-7" />
+                            </svg><span><b>kontakt@nordtrans.example</b><br>odpowiadamy w 2 h</span></div>
+                    </div>
+                    <div class="map"><iframe title="Mapa poglądowa – lokalizacja fikcyjna na Morzu Bałtyckim"
+                            loading="lazy"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=17.2%2C54.6%2C20.0%2C55.5&amp;layer=mapnik&amp;marker=55.05%2C18.6"></iframe>
+                    </div>
+                </div>
+                <form class="rr" aria-label="Formularz zapytania ofertowego">
+                    <div class="row"><label>Imię i nazwisko<input required
+                                placeholder="Jan Kowalski"></label><label>Firma<input placeholder="Nazwa firmy"></label>
+                    </div>
+                    <div class="row"><label>E-mail<input type="email" required
+                                placeholder="jan@firma.pl"></label><label>Telefon<input type="tel"
+                                placeholder="+48 …"></label></div>
+                    <div class="row"><label>Z (miejscowość)<input placeholder="np. Kraków"></label><label>Do
+                            (miejscowość)<input placeholder="np. Hamburg"></label></div>
+                    <label>Rodzaj transportu<select>
+                            <option>Całopojazdowy (FTL)</option>
+                            <option>Drobnica / palety</option>
+                            <option>Chłodniczy</option>
+                            <option>Ekspresowy</option>
+                        </select></label>
+                    <label>Opis ładunku<textarea rows="4"
+                            placeholder="Waga, wymiary, termin załadunku…"></textarea></label>
+                    <button class="btn btn-a" type="submit" style="justify-content:center">Wyślij zapytanie</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="fgrid">
+                <div class="logo" style="color:#fff">NORDTRANS</div>
+                <nav aria-label="Stopka"><a href="#uslugi">Usługi</a><a href="#proces">Jak działamy</a><a
+                        href="#flota">Flota</a><a href="#" data-demo>Polityka prywatności</a><a href="#"
+                        data-demo>Regulamin</a></nav>
+            </div>
+            <p class="disc"><strong>Strona pokazowa.</strong> Nordtrans Logistics jest firmą fikcyjną. Wszystkie nazwy,
+                dane kontaktowe, liczby i opinie zamieszczone na tej stronie są nieprawdziwe i służą wyłącznie
+                prezentacji projektu graficznego. Lokalizacja na mapie jest przypadkowa i nie wskazuje żadnej
+                istniejącej siedziby. © 2026 Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite">To strona pokazowa – ta funkcja jest nieaktywna.</div>
+
+    <script>
+        const toast = document.getElementById('toast'); let tt;
+        function demo() { toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 3800) }
+        document.addEventListener('click', e => { if (e.target.closest('[data-demo]')) { e.preventDefault(); demo() } });
+        document.querySelectorAll('form').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); demo() }));
+        const b = document.querySelector('.burger'), m = document.getElementById('menu');
+        b.addEventListener('click', () => { const o = m.classList.toggle('open'); b.setAttribute('aria-expanded', o) });
+        m.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { m.classList.remove('open'); b.setAttribute('aria-expanded', false) }));
+        function count(el) { const n = +el.dataset.n; let c = 0; const s = n / 50; const t = setInterval(() => { c += s; if (c >= n) { c = n; clearInterval(t) } el.textContent = Math.round(c) }, 28) }
+        const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); const n = x.target.querySelector('[data-n]'); if (n) count(n); io.unobserve(x.target) } }), { threshold: .15 });
+        document.querySelectorAll('.rl,.rr,.ru').forEach(el => io.observe(el));
+    </script>
+</body>
+
+</html>
